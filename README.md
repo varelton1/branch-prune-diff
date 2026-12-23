@@ -1,0 +1,1 @@
+Consumes a CSV stream of merged branch timestamps in UTC and outputs a unified diff of refs slated for pruning alongside docker build cache tags.
